@@ -7,6 +7,11 @@ if fail = LoadPackage("AutoDoc", ">= 2019.04.10") then
     Error("AutoDoc 2019.04.10 or newer is required");
 fi;
 
-AutoDoc(rec( scaffold := rec( MainPage := false ),
-             gapdoc := rec( main := "quagroup.xml" ),
-             extract_examples := true));
+AutoDoc(rec(
+    scaffold := rec(
+        includes := [ "chapters.xml" ],
+        bib := "quagroup",
+    ),
+    extract_examples := true,
+    gapdoc := rec( LaTeXOptions := rec( LateExtraPreamble := "\\usepackage{amsmath}" ) ),
+));

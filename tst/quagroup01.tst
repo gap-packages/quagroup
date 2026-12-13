@@ -10,7 +10,7 @@
 #
 gap> START_TEST("quagroup01.tst");
 
-# doc/quagroup.xml:69-114
+# doc/chapters.xml:55-100
 gap> # We define a root system by giving its type:
 gap> R:= RootSystem( "B", 2 );
 <root system of type B2>

@@ -1,17 +1,3 @@
-<?xml version="1.0" encoding="utf-8"?>
-
-<?LaTeX ExtraPreamble="\usepackage{amsmath}"?>
-
-<!DOCTYPE Book SYSTEM "gapdoc.dtd">
-
-<Book Name="quagroup">
-
-<#Include SYSTEM "title.xml">
-
-<TableOfContents/>
-
-<Body>
-
 <Chapter> <Heading>Introduction</Heading>
 
 This is the manual for the &GAP; package <Package>QuaGroup</Package>, for 
@@ -2506,13 +2492,3 @@ gap> # Which gives us a piece of the canonical basis of V.
 </Section>
 
 </Chapter>
-
-
-</Body>
-
-<Bibliography Databases="quagroup" />
-
-<TheIndex/>
-
-</Book>
-
