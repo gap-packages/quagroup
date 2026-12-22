@@ -12,7 +12,7 @@ This fixes the notations and definitions that we use. Then in Chapter
 constitute the package. <P/>
 
 The package can be obtained from 
-<URL>http://www.math.uu.nl/people/graaf/quagroup.html</URL> 
+<URL>https://gap-packages.github.io/quagroup/</URL> 
 The directory <F>quagroup/doc</F> contains the manual of the package in 
 <F>dvi</F>, <F>ps</F>, <F>pdf</F> and <F>html</F> format. 
 The manual was built with the &GAP; share package 

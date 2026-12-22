@@ -17,7 +17,7 @@ Persons := [
   IsAuthor := true,
   IsMaintainer := true,
   Email := "degraaf@science.unitn.it",
-  WWWHome := "http://www.science.unitn.it/~degraaf",
+  WWWHome := "https://degraaf.maths.unitn.it/",
   Place := "Trento",
   Institution := "Dipartimento di Matematica"
   ),
