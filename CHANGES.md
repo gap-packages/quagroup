@@ -38,7 +38,7 @@ This file describes changes in the GAP package 'quagroup'.
 
   - Added the function HWModuleByTensorProduct.
 
-  - Removed the record QGOptions (we want the modules to tore their
+  - Removed the record QGOptions (we want the modules to store their
     sparse matrices anyway, and also we want to store the canonical
     elements).
 
